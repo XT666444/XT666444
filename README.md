@@ -1,16 +1,15 @@
-## Hi there 👋
+ Hey there 👋
+I'm Konrad, a self taught programmer.
+I design and build whatever i can imagine. 
+If i get an idea i just do it.
 
-<!--
-**XT666444/XT666444** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My favorite programming languages are Python and Rust.
+My favorite Tool is codex.
+My favorite IDE is Zed.
 
-Here are some ideas to get you started:
+Fun Facts:
+- I have 2 dogs
+- I hate vegetables
+- Hobbies Programming, Vibe Coding, Building Things
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
